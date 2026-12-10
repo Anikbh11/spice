@@ -76,3 +76,15 @@
     });
   });
 })();
+
+// homepage banner: cycle the slides (TNG-style), paused for reduced motion
+(function () {
+  const slides = document.querySelectorAll(".banner-slide");
+  if (slides.length < 2 || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  let i = 0;
+  setInterval(() => {
+    slides[i].classList.remove("is-active");
+    i = (i + 1) % slides.length;
+    slides[i].classList.add("is-active");
+  }, 6500);
+})();

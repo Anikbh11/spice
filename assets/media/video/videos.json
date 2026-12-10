@@ -1,0 +1,74 @@
+{
+ "web_to_galaxies": {
+  "seconds": 120,
+  "width": 1920,
+  "height": 1080,
+  "mb": 28.3
+ },
+ "dark_matter": {
+  "seconds": 20,
+  "width": 1920,
+  "height": 1080,
+  "mb": 6.2
+ },
+ "cosmic_gas": {
+  "seconds": 14,
+  "width": 1920,
+  "height": 1080,
+  "mb": 4.0
+ },
+ "filaments": {
+  "seconds": 18,
+  "width": 1920,
+  "height": 1080,
+  "mb": 8.9
+ },
+ "archipelago": {
+  "seconds": 22,
+  "width": 1920,
+  "height": 1080,
+  "mb": 19.1
+ },
+ "lanes": {
+  "seconds": 14,
+  "width": 1920,
+  "height": 1080,
+  "mb": 10.8
+ },
+ "velocity": {
+  "seconds": 12,
+  "width": 1920,
+  "height": 1080,
+  "mb": 2.2
+ },
+ "ionising": {
+  "seconds": 12,
+  "width": 1920,
+  "height": 1080,
+  "mb": 12.4
+ },
+ "metals": {
+  "seconds": 12,
+  "width": 1920,
+  "height": 1080,
+  "mb": 1.7
+ },
+ "assembly": {
+  "seconds": 17,
+  "width": 1920,
+  "height": 1280,
+  "mb": 6.1
+ },
+ "ridges": {
+  "seconds": 8,
+  "width": 1920,
+  "height": 1280,
+  "mb": 1.5
+ },
+ "three_models": {
+  "seconds": 12,
+  "width": 1920,
+  "height": 798,
+  "mb": 1.9
+ }
+}

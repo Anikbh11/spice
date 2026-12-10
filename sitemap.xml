@@ -2,10 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://anikbh11.github.io/spice/</loc></url>
   <url><loc>https://anikbh11.github.io/spice/simulations.html</loc></url>
-  <url><loc>https://anikbh11.github.io/spice/publications.html</loc></url>
   <url><loc>https://anikbh11.github.io/spice/data.html</loc></url>
   <url><loc>https://anikbh11.github.io/spice/images.html</loc></url>
-  <url><loc>https://anikbh11.github.io/spice/contact.html</loc></url>
   <url><loc>https://anikbh11.github.io/spice/project-feedback-reionisation.html</loc></url>
   <url><loc>https://anikbh11.github.io/spice/project-lya-emission.html</loc></url>
   <url><loc>https://anikbh11.github.io/spice/project-uvlf-variability.html</loc></url>
@@ -17,4 +15,6 @@
   <url><loc>https://anikbh11.github.io/spice/project-lya-stacks.html</loc></url>
   <url><loc>https://anikbh11.github.io/spice/project-ionising-escape-jwst.html</loc></url>
   <url><loc>https://anikbh11.github.io/spice/project-metallicity-gradients-feedback.html</loc></url>
+  <url><loc>https://anikbh11.github.io/spice/research.html</loc></url>
+  <url><loc>https://anikbh11.github.io/spice/people.html</loc></url>
 </urlset>

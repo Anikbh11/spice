@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="SPICE is a radiation-hydrodynamics simulation suite for studying stellar feedback, the first galaxies, and cosmic reionisation.">
-  <meta name="theme-color" content="#f3f0e9">
+  <meta name="theme-color" content="#0d0e12">
   <link rel="canonical" href="https://anikbh11.github.io/spice/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="SPICE | The first galaxies and cosmic reionisation">
@@ -16,7 +16,7 @@
   <meta property="og:image:alt" content="SPICE: the first galaxies and cosmic reionisation, over a stylised cosmic-web visual.">
   <meta name="twitter:card" content="summary_large_image">
   <title>SPICE | The first galaxies and cosmic reionisation</title>
-  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/site.css?v=1796934307">
   <script src="assets/js/site.js" defer></script>
 </head>
 <body class="home-page">
@@ -24,330 +24,70 @@
 
   <header class="site-header">
     <div class="shell site-header-inner">
-      <a class="brand" href="index.html" aria-label="SPICE homepage">SPICE <small>Simulation suite</small></a>
+      <a class="brand" href="index.html" aria-label="SPICE homepage">SPICE Simulations</a>
       <nav class="site-nav" aria-label="Primary navigation">
-        <a href="simulations.html">Project description</a>
-        <a href="#projects">Projects</a>
-        <a href="publications.html">Publications</a>
-        <a href="data.html">Data</a>
-        <a href="images.html">Media</a>
-        <a href="#people">People</a>
-        <a href="contact.html">Contact</a>
+        <a href="simulations.html">Project Description</a>
+        <a href="research.html">Results</a>
+        <a href="images.html">Images + Videos</a>
+        <a href="data.html">Data Access</a>
+        <a href="people.html">People</a>
+        <a class="nav-explore" href="https://anikbh11.github.io/inside-spice/">Explore in 3D</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero shell">
-      <div class="hero-grid hero-intro-grid reveal">
-        <div>
-          <p class="eyebrow">Simulating the early Universe</p>
-          <h1>The SPICE simulation suite</h1>
-          <p class="hero-lede">Impact of stellar feedback on the first galaxies and <span class="phrase-lock">cosmic reionisation</span>.</p>
-          <div class="hero-summary">
-            <p>JWST is observing galaxies less than a billion years after the Big Bang. SPICE simulates this period, following the growth of early galaxies and the ultraviolet radiation that ionised the hydrogen between them.</p>
-            <p>The flagship calculations evolve dark matter, gas, stars, chemistry, and radiation in a 10 cMpc/<i>h</i> periodic volume from <i>z</i> = 30 to <i>z</i> = 5. The finest cells reach approximately 28 physical parsecs at <i>z</i> = 5.</p>
-            <p>The three runs start from the same cosmological initial conditions and use the same galaxy-formation model. They differ in the timing and energy of supernova explosions. With the other inputs fixed, differences in star formation, galaxy structure, metal transport, ionising-photon escape, and reionisation can be compared directly. Synthetic observations are compared with measurements from JWST, ALMA, the VLT, and other facilities.</p>
-          </div>
-        </div>
-      </div>
-
-      <figure class="hero-figure landing-atlas reveal">
-        <div class="landing-atlas-image">
-          <img src="images/summary.jpeg" width="2787" height="1706" alt="Composite SPICE visual showing the cosmic density field at redshift five, zoomed gas structure, radiation fields, and galaxy-scale emission maps.">
-        </div>
-        <figcaption class="figure-caption">
-          <strong>Simulation atlas</strong>
-          <span>From the large-scale cosmic web to galaxy-scale gas and synthetic emission, SPICE follows the coupled evolution of matter and radiation during reionisation.</span>
-        </figcaption>
-      </figure>
+    <section class="banner shell" aria-label="SPICE renders">
+      <div class="banner-slides"><figure class="banner-slide is-active"><img src="assets/media/banner/pc_hot.jpg" width="1920" height="600" alt="Hot gas around the first galaxies"><figcaption><strong>Hot gas around the first galaxies</strong><span>Gas heated by supernovae and shocks glows gold around the galaxies of the densest region of the SPICE volume (bursty-sn, z = 5).</span></figcaption></figure><figure class="banner-slide"><img src="assets/media/banner/dmvel_fast.jpg" width="1920" height="600" alt="The speed of the gas" loading="lazy"><figcaption><strong>The speed of the gas</strong><span>Outflows hollow out cavities around the central galaxies; dark-matter haloes glow white (bursty-sn).</span></figcaption></figure><figure class="banner-slide"><img src="assets/media/banner/radobs_bursty.jpg" width="1920" height="600" alt="Light and shadow" loading="lazy"><figcaption><strong>Light and shadow</strong><span>Ionising radiation from the galaxies, with neutral hydrogen casting dark shadows (bursty-sn).</span></figcaption></figure><figure class="banner-slide"><img src="assets/media/banner/tng_speed.jpg" width="1920" height="600" alt="Gas motions across the volume" loading="lazy"><figcaption><strong>Gas motions across the volume</strong><span>The speed of the gas across the whole SPICE volume, with the dark-matter web in white.</span></figcaption></figure><figure class="banner-slide"><img src="assets/media/banner/dmvel_flow.jpg" width="1920" height="600" alt="Dark matter and fast gas" loading="lazy"><figcaption><strong>Dark matter and fast gas</strong><span>Dark matter from diffuse filaments (blue) to haloes (orange), with fast gas as a white haze.</span></figcaption></figure><figure class="banner-slide"><img src="assets/media/banner/radobs_smooth.jpg" width="1920" height="600" alt="Light and shadow, smooth-sn" loading="lazy"><figcaption><strong>Light and shadow, smooth-sn</strong><span>The same region in smooth-sn: less ionising light escapes, and more of the gas stays neutral.</span></figcaption></figure><figure class="banner-slide"><img src="assets/media/banner/tng_dm.jpg" width="1920" height="600" alt="The dark-matter web" loading="lazy"><figcaption><strong>The dark-matter web</strong><span>The whole SPICE volume in dark matter, from filaments (blue) to haloes (orange and white).</span></figcaption></figure><figure class="banner-slide"><img src="assets/media/banner/dm_region.jpg" width="1920" height="600" alt="Haloes and subhaloes" loading="lazy"><figcaption><strong>Haloes and subhaloes</strong><span>Dark matter around the most massive haloes in the simulation.</span></figcaption></figure><figure class="banner-slide"><img src="assets/media/banner/f_temperature.jpg" width="1920" height="600" alt="Gas temperature" loading="lazy"><figcaption><strong>Gas temperature</strong><span>Supernova-heated gas around the galaxies of the densest region.</span></figcaption></figure></div>
     </section>
 
-    <section class="section shell" id="why-spice" aria-labelledby="overview-title">
-      <div class="section-header reveal">
-        <div>
-          <p class="kicker">Why SPICE?</p>
-          <h2 id="overview-title">A virtual laboratory for galaxies and reionisation</h2>
-        </div>
-        <div class="section-intro section-intro-rich">
-          <p>Cosmic reionisation was not driven by photon production alone. Ionising radiation from young stars first had to cross a dense, chemically evolving interstellar medium, enter the circumgalactic gas, and only then contribute to the ionisation of intergalactic hydrogen. The relevant source term therefore depends on both the stellar ionising luminosity and the fraction of photons that escape from each galaxy.</p>
-          <p>Stellar feedback couples these quantities. Photoheating, radiation pressure, winds, and supernovae regulate the conversion of gas into stars, while also changing the density distribution and covering fraction of neutral gas around those stars. The same feedback event can reduce the instantaneous star-formation rate but increase the escaping ionising emissivity by opening low-column-density channels.</p>
-          <p>Observations measure the light that survives this process, not the complete gas history that produced it. Accretion, turbulent collapse, enrichment, dust attenuation, resonant scattering, and instrumental selection all enter the comparison. SPICE follows these processes in a common radiation-hydrodynamic framework and changes the supernova prescription while keeping the initial conditions and the rest of the galaxy model fixed.</p>
-        </div>
-      </div>
-
-      <div class="motivation-thesis reveal">
-        <p class="kicker">The discriminating question</p>
-        <p>With the broader galaxy-formation model fixed, which properties of early galaxies retain a measurable memory of stellar feedback? Which familiar observables remain degenerate across different supernova timing and energy prescriptions?</p>
-      </div>
-
+    <section class="shell title-block">
+      <h1>The SPICE Project</h1>
+      <p class="hero-lede">Radiation-hydrodynamics simulations of the first galaxies and cosmic reionisation.</p>
+      <div class="hero-actions"><a class="button-primary" href="https://anikbh11.github.io/inside-spice/">Explore the simulation in 3D</a><a class="text-link" href="simulations.html">Project description <span aria-hidden="true">→</span></a></div>
     </section>
-
-    <section class="section section-wash section-wash-rose shell" aria-labelledby="models-title">
-      <div class="section-header reveal">
+    <section class="section shell home-welcome" aria-labelledby="welcome-title">
+      <div class="welcome-grid">
         <div>
-          <p class="kicker">Controlled simulation experiment</p>
-          <h2 id="models-title">Matched initial conditions, three feedback models</h2>
+          <h2 id="welcome-title">Welcome</h2>
+          <p>SPICE is a suite of cosmological radiation-hydrodynamics simulations of the first galaxies and the epoch of reionisation. The simulations follow a 10 cMpc/<i>h</i> volume of the young Universe from redshift 30 to 5, from 100 million to 1.2 billion years after the Big Bang, and evolve dark matter, gas, stars and the light of young stars together, with gas cells as small as about 28 parsecs.</p>
+          <p>SPICE is designed as a controlled experiment. Its three simulations start from the same initial conditions and share the same galaxy-formation model; they differ only in how supernovae release their energy: all at once, 10 million years after the stars form (bursty-sn), spread over 3 to 40 million years (smooth-sn), or with varying energies and hypernovae (hyper-sn). Every difference between the runs can therefore be traced back to stellar feedback.</p>
+          <p>With these simulations we ask how supernovae shape the first galaxies, how much ionising radiation escapes from them, and which observables, from the ultraviolet continuum to Lyα, [O III] and [C II] emission, keep a memory of feedback. Mock observations put the simulated galaxies in the same terms as JWST, ALMA and ground-based telescopes.</p>
+          <p>The simulations are presented in <a href="https://arxiv.org/abs/2310.16895" target="_blank" rel="noopener">Bhagwat et al. (2024)</a>. Read the <a href="simulations.html">project description</a>, browse the <a href="research.html">results</a>, or <a href="https://anikbh11.github.io/inside-spice/">fly through the simulations</a> in 3D.</p>
+          <p class="signature">— The SPICE Collaboration</p>
         </div>
-        <div class="section-intro section-intro-rich"><p>All three flagship runs use the same volume, initial density field, refinement strategy, radiation transport, chemistry, and star-formation model. They therefore form corresponding haloes in the same cosmic environments.</p><p>The controlled variable is how core-collapse supernova energy is distributed in time and, for Hyper-SN, across event energies. Comparing matched galaxies reveals how the temporal coherence of feedback changes gas retention, metal transport, disc formation, ionising escape, and the topology of reionisation.</p></div>
-      </div>
-
-      <div class="card-grid reveal">
-        <article class="model-card bursty">
-          <span class="card-index">M01</span>
-          <h3>Bursty-SN</h3>
-          <p>All core-collapse supernovae associated with a stellar particle explode together at an age of 10 Myr, with 2 × 10<sup>51</sup> erg assigned to each event. The temporal clustering produces rapid pressurisation, strong outflows, and repeated disruption of dense star-forming gas.</p>
-          <span class="card-meta">Coherent energy injection</span>
-        </article>
-        <article class="model-card smooth">
-          <span class="card-index">M02</span>
-          <h3>Smooth-SN</h3>
-          <p>Explosion times are sampled between 3 and 40 Myr from the STARBURST99 supernova rate, again using 2 × 10<sup>51</sup> erg per event. Energy is delivered less coherently, allowing gas to remain concentrated and massive rotationally supported systems to assemble more readily.</p>
-          <span class="card-meta">Distributed energy injection</span>
-        </article>
-        <article class="model-card hyper">
-          <span class="card-index">M03</span>
-          <h3>Hyper-SN</h3>
-          <p>Explosion times are distributed as in Smooth-SN, but event energies vary and a metallicity-dependent fraction reach 10<sup>52</sup> erg. This tests whether rare hypernovae in metal-poor stellar populations can modify early enrichment and outflows without imposing synchronous explosions.</p>
-          <span class="card-meta">Metallicity-dependent hypernovae</span>
-        </article>
-      </div>
-
-      <figure class="comparison-figure reveal">
-        <div class="comparison-matrix" aria-label="Temperature and metallicity comparison across three feedback models">
-          <article class="model-slice">
-            <h3>Bursty-SN</h3>
-            <div class="model-channel"><span>Temperature</span><img src="assets/images/models/bursty-temperature.jpg" width="1386" height="565" loading="lazy" alt="Gas temperature in the Bursty-SN simulation at redshift five."></div>
-            <div class="model-channel"><span>Metallicity</span><img src="assets/images/models/bursty-metallicity.jpg" width="1386" height="565" loading="lazy" alt="Gas-phase metallicity in the Bursty-SN simulation at redshift five."></div>
-          </article>
-          <article class="model-slice">
-            <h3>Smooth-SN</h3>
-            <div class="model-channel"><span>Temperature</span><img src="assets/images/models/smooth-temperature.jpg" width="1386" height="565" loading="lazy" alt="Gas temperature in the Smooth-SN simulation at redshift five."></div>
-            <div class="model-channel"><span>Metallicity</span><img src="assets/images/models/smooth-metallicity.jpg" width="1386" height="565" loading="lazy" alt="Gas-phase metallicity in the Smooth-SN simulation at redshift five."></div>
-          </article>
-          <article class="model-slice">
-            <h3>Hyper-SN</h3>
-            <div class="model-channel"><span>Temperature</span><img src="assets/images/models/hyper-temperature.jpg" width="1386" height="565" loading="lazy" alt="Gas temperature in the Hyper-SN simulation at redshift five."></div>
-            <div class="model-channel"><span>Metallicity</span><img src="assets/images/models/hyper-metallicity.jpg" width="1386" height="565" loading="lazy" alt="Gas-phase metallicity in the Hyper-SN simulation at redshift five."></div>
-          </article>
-        </div>
-        <figcaption class="figure-caption">
-          <strong>Model comparison</strong>
-          <span>Temperature (top) and gas-phase metallicity (bottom) at <i>z</i> = 5. Matched views show how the feedback prescriptions leave different thermal and chemical imprints on the large-scale structure.</span>
-        </figcaption>
-      </figure>
-      <a class="text-link" href="simulations.html">Explore the model and numerical design <span aria-hidden="true">→</span></a>
-    </section>
-
-    <section class="section section-wash section-wash-violet shell" id="projects" aria-labelledby="projects-title">
-      <div class="section-header reveal">
-        <div>
-          <p class="kicker">Research projects</p>
-          <h2 id="projects-title">Tracing feedback from galaxies to reionisation</h2>
-        </div>
-        <div class="section-intro section-intro-rich"><p>The primary studies follow the feedback signal from the dynamics of simulated galaxies to quantities measured by JWST, ALMA, and ground-based spectroscopy. They test galaxy morphology, ionising escape, Lyα radiative transfer, ultraviolet variability, and metal-line emission.</p><p>Each project page explains the numerical or observational construction of the diagnostic, guides the reader through a central figure, and discusses results and limitations from the full paper. The aim is to distinguish a robust physical inference from a trend that depends on aperture, line selection, sample definition, or unresolved modelling assumptions.</p></div>
-      </div>
-
-      <div class="project-grid reveal">
-        <a class="project-card" href="project-feedback-reionisation.html">
-          <div class="project-visual project-plot"><img src="assets/images/papers/spice-feedback-reionisation.png" width="1030" height="740" loading="lazy" alt=""><span>Feedback · Morphology · Reionisation</span></div>
-          <div class="project-copy">
-            <span class="status">Bhagwat et al. · 2024</span>
-            <h3>Feedback and cosmic reionisation</h3>
-            <p>Changing the temporal clustering of supernovae reorganises the interstellar and circumgalactic gas. Bursty feedback produces more dispersion-supported systems and substantially larger Lyman-continuum escape fractions, allowing reionisation to proceed earlier even without the largest intrinsic photon budget.</p>
-            <span class="project-arrow">Explore project →</span>
-          </div>
-        </a>
-
-        <a class="project-card" href="project-lya-emission.html">
-          <div class="project-visual project-plot"><img src="assets/images/papers/spice-lya-spectra-maps.png" width="2400" height="2282" loading="lazy" alt=""><span>Lyα · Offsets · Transfer</span></div>
-          <div class="project-copy">
-            <span class="status">Bhagwat et al. · 2025</span>
-            <h3>Interpreting Lyα at <i>z</i> &gt; 5</h3>
-            <p>Resonant transfer through the simulated multiphase gas commonly displaces the emergent Lyα peak from the compact ultraviolet source. Mock JWST and ground-based observations then show how that physical offset, extended emission, and slit placement alter the recovered line flux and equivalent width.</p>
-            <span class="project-arrow">Explore project →</span>
-          </div>
-        </a>
-
-        <a class="project-card" href="project-uvlf-variability.html">
-          <div class="project-visual project-plot"><img src="assets/images/papers/spice-uvlf-variability.png" width="2180" height="2170" loading="lazy" alt=""><span>UVLF · Variability · JWST</span></div>
-          <div class="project-copy">
-            <span class="status">Basu et al. · 2026</span>
-            <h3>UV luminosity-function variability</h3>
-            <p>Following the same galaxy population over 10, 30, and 50 Myr separates cosmological growth from short-lived luminous phases. Variability is strongest in shallow potential wells and in Bursty-SN, broadening the range of halo masses represented in a UV-selected sample.</p>
-            <span class="project-arrow">Explore project →</span>
-          </div>
-        </a>
-
-        <a class="project-card" href="project-oiii-emission.html">
-          <div class="project-visual project-plot"><img src="assets/images/papers/spice-oiii-luminosity-function.png" width="2020" height="780" loading="lazy" alt=""><span>[O III] · JWST · ALMA</span></div>
-          <div class="project-copy">
-            <span class="status">Casavecchia et al. · 2026</span>
-            <h3>[O III] as a feedback diagnostic</h3>
-            <p>Cell-by-cell ionisation and statistical-equilibrium calculations predict the optical 5008 Å and far-infrared 88 μm transitions. Their luminosity functions and resolved morphologies retain feedback-dependent differences that are less apparent in the dust-attenuated ultraviolet continuum.</p>
-            <span class="project-arrow">Explore project →</span>
-          </div>
-        </a>
-
-        <a class="project-card project-card-wide" href="project-cii-emission.html">
-          <div class="project-visual project-plot"><img src="assets/images/papers/spice-cii-sfr.png" width="2020" height="860" loading="lazy" alt=""><span>[C II] · Star formation · Kinematics</span></div>
-          <div class="project-copy">
-            <span class="status">Bhagwat et al. · 2026</span>
-            <h3>[C II] in the first galaxies</h3>
-            <p>Equilibrium carbon ionisation and collisional excitation are used to construct ALMA-like 158 μm datacubes. [C II] maps the extended cool neutral reservoir and the emergence of rotational support, but remains faint in much of the hot, rapidly outflowing gas and can severely underestimate wind mass loading.</p>
-            <span class="project-arrow">Explore project →</span>
-          </div>
-        </a>
-      </div>
-
-      <div class="collaborator-projects reveal" aria-labelledby="collaborator-projects-title">
-        <div class="collaborator-projects-heading">
-          <p class="kicker">Wider collaboration</p>
-          <h3 id="collaborator-projects-title">Studies using SPICE</h3>
-          <p>These studies use SPICE as a physical reference for interpreting observations or compare it with independently developed simulation suites. The connection ranges from forward-modelled aperture losses and line transfer to population-level tests of ionising escape and metal redistribution.</p>
-        </div>
-        <div class="collaborator-index">
-          <a href="project-metallicity-gradients-large-boxes.html"><span>01</span><div class="collaborator-study"><strong>Metallicity gradients in large-volume simulations</strong><small>A common analysis of EAGLE, Illustris, TNG, and SIMBA finds increasingly concentrated central enrichment at high redshift, in tension with the much flatter gradients inferred observationally.</small></div><em>Context study · Garcia et al. 2025</em><b aria-hidden="true">→</b></a>
-          <a href="project-oi63-absorption.html"><span>02</span><div class="collaborator-study"><strong>The absorbed [O I] 63 μm Universe</strong><small>Deep ALMA non-detections in lensed dusty galaxies are compared with SPICE line transfer, showing how cool foreground gas and viewing geometry can suppress an intrinsically luminous neutral-gas coolant.</small></div><em>ALMA + SPICE · De Breuck et al. 2026</em><b aria-hidden="true">→</b></a>
-          <a href="project-lya-visibility-uds.html"><span>03</span><div class="collaborator-study"><strong>Lyα visibility and ionised bubbles in UDS</strong><small>After calibrating microshutter losses with SPICE, the Lyα equivalent-width distribution points to a highly neutral UDS field and strong sightline-to-sightline variation during reionisation.</small></div><em>JWST + SPICE · Napolitano et al. 2026</em><b aria-hidden="true">→</b></a>
-          <a href="project-lya-stacks.html"><span>04</span><div class="collaborator-study"><strong>The radial structure of stacked Lyα emitters</strong><small>Radially resolved stacks of 287 JWST/NIRSpec galaxies show outward-rising Lyα equivalent width and escape fraction. The joint profile is reproduced more closely by SPICE Bursty than by SPICE Smooth.</small></div><em>JWST + SPICE · Tripodi et al. 2026</em><b aria-hidden="true">→</b></a>
-          <a href="project-ionising-escape-jwst.html"><span>05</span><div class="collaborator-study"><strong>Ionising escape in reionisation-era galaxies</strong><small>Spectral modelling of 1,428 galaxies infers many low-escape systems and a smaller high-escape tail. The cumulative distribution is closest to the intermittent escape predicted by SPICE Bursty.</small></div><em>JWST + SPICE · Giovinazzo et al. 2026</em><b aria-hidden="true">→</b></a>
-          <a href="project-metallicity-gradients-feedback.html"><span>06</span><div class="collaborator-study"><strong>Bursty feedback and metallicity gradients</strong><small>A cross-code comparison of SPICE, FIRE-2, and THESAN associates temporally clustered feedback with flatter high-redshift metallicity gradients and more efficient redistribution of enriched gas.</small></div><em>Simulation comparison · Garcia et al. 2026</em><b aria-hidden="true">→</b></a>
-        </div>
+        <figure class="welcome-figure"><img src="images/summary.jpeg" width="2787" height="1706" alt="SPICE overview: the cosmic web at redshift five, zoomed gas structure, radiation fields and galaxy-scale emission maps."><figcaption>From the cosmic web to a single galaxy: the SPICE volume at <i>z</i> = 5 (Bhagwat et al. 2024).</figcaption></figure>
       </div>
     </section>
 
-    <section class="section shell" aria-labelledby="findings-title">
-      <div class="section-header reveal">
-        <div>
-          <p class="kicker">Science highlights</p>
-          <h2 id="findings-title">From feedback to observables</h2>
-        </div>
-        <div class="section-intro section-intro-rich">
-          <p>SPICE directly evolves density, temperature, velocity, ionisation state, stellar age, and metallicity. Telescopes instead record photons after transfer through gas and dust, projection onto the sky, finite resolution, aperture losses, noise, and sample selection.</p>
-          <p>Those steps can change the comparison. Lyα is scattered away from its production site, line emission weights particular gas phases, and a slit or surface-brightness threshold may miss extended light. An intrinsic luminosity or star-formation rate is not automatically equivalent to the value reported in an observing catalogue.</p>
-          <p>We assign spectra to star particles using their ages and metallicities, calculate line emissivities from the gas state, and propagate photons through the simulated galaxies. The resulting images, spectra, and datacubes are then convolved and sampled with the relevant filters, apertures, beams, and spectral channels.</p>
-        </div>
-      </div>
 
-      <figure class="photometry-feature reveal">
-        <div class="photometry-feature-image">
-          <img src="assets/images/observables/spice-jwst-rgb-photometry.jpg" width="2000" height="857" loading="lazy" alt="Montage of false-colour synthetic JWST images of structurally diverse SPICE galaxies.">
-        </div>
-        <figcaption class="figure-caption">
-          <strong>Mock JWST photometry</strong>
-          <span>False-colour RGB views assembled from synthetic broad-band photometry spanning the JWST F115W–F444W filters. Stellar populations, nebular emission, dust, morphology, and viewing angle combine to produce the light an imaging survey would classify and measure.</span>
-        </figcaption>
-      </figure>
-
-      <div class="evidence-pathway reveal" aria-label="SPICE evidence pathway">
-        <article class="evidence-step">
-          <div class="evidence-marker"><span>01</span><i aria-hidden="true"></i></div>
-          <p class="evidence-label">Evolve the source</p>
-          <h3>Resolve the physical state</h3>
-          <p>SPICE follows gas density, temperature, velocity, metallicity, ionisation, radiation, and coeval stellar populations. These fields can be compared at fixed initial conditions across the three feedback runs.</p>
-        </article>
-        <article class="evidence-step">
-          <div class="evidence-marker"><span>02</span><i aria-hidden="true"></i></div>
-          <p class="evidence-label">Generate and transport light</p>
-          <h3>Generate observable photons</h3>
-          <p>BPASS populations supply age- and metallicity-dependent continua; atomic calculations assign metal-line emissivities cell by cell; RASCAS propagates UV and Lyα photons through gas and dust along multiple sightlines.</p>
-        </article>
-        <article class="evidence-step">
-          <div class="evidence-marker"><span>03</span><i aria-hidden="true"></i></div>
-          <p class="evidence-label">Measure the mock data</p>
-          <h3>Recover telescope measurements</h3>
-          <p>Synthetic images, spectra, and datacubes are passed through filters, slits, apertures, ALMA-like beams, velocity channels, and noise before luminosities, equivalent widths, sizes, and kinematics are recovered.</p>
-        </article>
-      </div>
-
-      <figure class="spectrum-feature reveal">
-        <div class="spectrum-feature-plot">
-          <img src="assets/images/observables/spice-synthetic-spectrum.png" width="1483" height="651" loading="lazy" alt="Synthetic SPICE galaxy spectrum showing continuum and labelled ultraviolet and optical emission lines across observed wavelength.">
-        </div>
-        <figcaption>
-          <p class="kicker">A mock observation</p>
-          <h3>From simulated matter to measurable light</h3>
-          <p>This synthetic spectrum combines stellar continua with nebular-line emission from a SPICE galaxy. It can be sampled in the same wavelength range and with the same apertures as an observed spectrum.</p>
-          <p>Each line selects a different part of the gas and depends on abundance, excitation, dust, and geometry. Using several lines places more constraints on the model than comparing a single luminosity.</p>
-        </figcaption>
-      </figure>
-
-      <div class="observable-ledger reveal" aria-labelledby="observable-ledger-title">
-        <header>
-          <div><p class="kicker">Forward-modelled diagnostics</p><h3 id="observable-ledger-title">One galaxy, a multi-wavelength view</h3></div>
-          <p>Each tracer weights a different part of the galaxy. Comparing several of them shows which differences come from the feedback model and which come from the measurement.</p>
-        </header>
-        <div class="observable-row observable-row-uv">
-          <div class="observable-name"><span>01</span><strong>UV continuum</strong></div>
-          <p><b>Construct</b> Rest-frame 1500 Å light is assembled from BPASS v2.2.1 stellar populations and attenuated through the simulated dust and metal distribution along many rays.</p>
-          <p><b>Measure</b> Dust-attenuated magnitudes, luminosity functions, morphologies, and short-timescale variability connect feedback to JWST-selected galaxy populations.</p>
-        </div>
-        <div class="observable-row observable-row-lya">
-          <div class="observable-name"><span>02</span><strong>Lyα</strong></div>
-          <p><b>Construct</b> Photon packets from recombination, collisional excitation, and the stellar continuum scatter through neutral hydrogen, deuterium, and dust with RASCAS.</p>
-          <p><b>Measure</b> Multi-angle datacubes are sampled with JWST micro-shutter and ground-based slit geometries, revealing offsets, extended haloes, flux losses, and equivalent-width bias.</p>
-        </div>
-        <div class="observable-row observable-row-oiii">
-          <div class="observable-name"><span>03</span><strong>[O III]</strong></div>
-          <p><b>Construct</b> Oxygen ionisation balance and five-level O<sup>++</sup> statistical equilibrium provide cell-by-cell emissivities for 5008 Å, 4960 Å, and 88 μm emission.</p>
-          <p><b>Measure</b> Optical and far-infrared luminosity functions, maps, sizes, and luminosity-weighted kinematics link the same ion to complementary JWST and ALMA regimes.</p>
-        </div>
-        <div class="observable-row observable-row-cii">
-          <div class="observable-name"><span>04</span><strong>[C II]</strong></div>
-          <p><b>Construct</b> The C I–C II–C III balance and collisional excitation by electrons and neutral hydrogen determine the 158 μm emissivity of every gas cell.</p>
-          <p><b>Measure</b> ALMA-like cubes include a 0.3-arcsec beam, 30 km s<sup>−1</sup> channels, and noise before moment maps, radial profiles, and line components are inferred.</p>
-        </div>
-      </div>
+    <section class="shell home-numbers" aria-label="SPICE in numbers">
+      <dl class="numbers">
+        <div><dt>3</dt><dd>simulations, one per supernova model</dd></div>
+        <div><dt>10 cMpc/<i>h</i></dt><dd>box, about 48 million light-years today</dd></div>
+        <div><dt>≈ 28 pc</dt><dd>smallest gas cells at <i>z</i> = 5</dd></div>
+        <div><dt><i>z</i> = 30 → 5</dt><dd>100 million to 1.2 billion years after the Big Bang</dd></div>
+        <div><dt>11</dt><dd>studies so far, five led by the SPICE team</dd></div>
+      </dl>
     </section>
-
-    <section class="section section-wash section-wash-teal shell" id="people" aria-labelledby="people-title">
-      <div class="section-header reveal">
-        <div>
-          <p class="kicker">Collaboration</p>
-          <h2 id="people-title">People behind SPICE</h2>
-        </div>
-        <p class="section-intro">The simulation and code team maintains the numerical experiment. A wider science collaboration develops analyses, observables, and comparisons with data.</p>
-      </div>
-
-      <div class="team-group reveal">
-        <div class="team-group-header"><h3>Simulation &amp; code team</h3><p>Designing, running, maintaining, and interpreting the shared radiation-hydrodynamics experiment.</p></div>
-        <div class="team-roster team-roster-core">
-          <a class="team-person" href="https://www.mpa-garching.mpg.de/person/110713" target="_blank" rel="noopener"><img src="photos/aniket-bhagwat.jpg" width="213" height="274" loading="lazy" alt="Portrait of Aniket Bhagwat"><div><span>Project lead · simulations &amp; analysis</span><h3>Aniket Bhagwat</h3><p>Max Planck Institute for Astrophysics, Germany</p></div><b aria-hidden="true">↗</b></a>
-          <a class="team-person" href="https://www.mpa-garching.mpg.de/person/44102/2377" target="_blank" rel="noopener"><img src="photos/bene.jpg" width="732" height="744" loading="lazy" alt="Portrait of Benedetta Ciardi"><div><span>Radiation &amp; reionisation</span><h3>Benedetta Ciardi</h3><p>Max Planck Institute for Astrophysics, Germany</p></div><b aria-hidden="true">↗</b></a>
-          <a class="team-person" href="https://www.mas.ncl.ac.uk/tiago.costa/" target="_blank" rel="noopener"><img src="photos/tiago-costa.jpg" width="1429" height="1355" loading="lazy" alt="Portrait of Tiago Costa"><div><span>Galaxy formation &amp; feedback</span><h3>Tiago Costa</h3><p>Newcastle University, United Kingdom</p></div><b aria-hidden="true">↗</b></a>
-          <a class="team-person" href="https://www.mpa-garching.mpg.de/members/94899" target="_blank" rel="noopener"><img src="photos/rudiger-pakmor.jpg" width="426" height="548" loading="lazy" alt="Portrait of Rüdiger Pakmor"><div><span>Numerical methods &amp; code</span><h3>Rüdiger Pakmor</h3><p>Max Planck Institute for Astrophysics, Germany</p></div><b aria-hidden="true">↗</b></a>
-        </div>
-      </div>
-
-      <div class="team-group reveal">
-        <div class="team-group-header"><h3>Science collaborators</h3><p>Extending SPICE into galaxy populations, line emission, stellar populations, and direct observational tests.</p></div>
-        <div class="team-roster">
-          <a class="team-person" href="https://www.mpa-garching.mpg.de/person/116144/2377" target="_blank" rel="noopener"><img src="photos/arghyadeep-basu.jpg" width="213" height="274" loading="lazy" alt="Portrait of Arghyadeep Basu"><div><span>Galaxy populations · UV variability</span><h3>Arghyadeep Basu</h3><p>CRAL Lyon / Max Planck Institute for Astrophysics</p></div><b aria-hidden="true">↗</b></a>
-          <a class="team-person" href="https://www.mpa-garching.mpg.de/person/125102" target="_blank" rel="noopener"><img src="photos/benedetta-casavecchia.jpg" width="213" height="274" loading="lazy" alt="Portrait of Benedetta Casavecchia"><div><span>Nebular emission · ISM diagnostics</span><h3>Benedetta Casavecchia</h3><p>Max Planck Institute for Astrophysics, Germany</p></div><b aria-hidden="true">↗</b></a>
-          <a class="team-person" href="https://www.mpa-garching.mpg.de/person/148939/2377" target="_blank" rel="noopener"><img src="photos/elie-cueto.jpg" width="213" height="274" loading="lazy" alt="Portrait of Elie Cueto"><div><span>Stellar populations · observable modelling</span><h3>Elie Cueto</h3><p>Max Planck Institute for Astrophysics, Germany</p></div><b aria-hidden="true">↗</b></a>
-          <a class="team-person" href="https://egaraldi.github.io/" target="_blank" rel="noopener"><img src="photos/enrico-garaldi.png" width="1023" height="965" loading="lazy" alt="Portrait of Enrico Garaldi"><div><span>Reionisation · intergalactic medium</span><h3>Enrico Garaldi</h3><p>Kavli IPMU, Japan</p></div><b aria-hidden="true">↗</b></a>
-          <a class="team-person" href="https://www.mpa-garching.mpg.de/members/137593" target="_blank" rel="noopener"><img src="photos/katyayani-trivedi.jpg" width="426" height="548" loading="lazy" alt="Portrait of Katyayani Trivedi"><div><span>Galaxy evolution · collaborative analysis</span><h3>Katyayani Trivedi</h3><p>Max Planck Institute for Astrophysics, Germany</p></div><b aria-hidden="true">↗</b></a>
-        </div>
-      </div>
-      <p class="source-note reveal">Portraits are linked to their public institutional or research profiles. <a href="photos/SOURCES.md">Review the local provenance and reuse checklist.</a></p>
-    </section>
-
-    <section class="section shell" id="contact" aria-labelledby="contact-title">
-      <div class="contact-panel reveal">
-        <h2 id="contact-title">Discuss SPICE with the team.</h2>
-        <div>
-          <p>Use the contact hub for new application ideas, scientific questions, collaborations, numerical-method enquiries, and future data requests. A structured enquiry form and direct email options are available there.</p>
-          <a class="button-link" href="contact.html">Contact the SPICE team</a>
-        </div>
-      </div>
+  
+    <section class="section shell home-news" aria-labelledby="news-title">
+      <h2 id="news-title">News</h2>
+      <ul class="news-list">
+        <li><time>Dec 2026</time><span><a href="https://anikbh11.github.io/inside-spice/">Inside SPICE</a>: fly through the simulations in your browser.</span></li>
+        <li><time>Apr 2026</time><span>Two new SPICE papers on what the [O III] and [C II] lines reveal about feedback: <a href="project-oiii-emission.html">Casavecchia et al.</a> and <a href="project-cii-emission.html">Bhagwat et al.</a></span></li>
+        <li><time>Mar 2026</time><span>Stacked JWST spectra of Lyα emitters compared with SPICE: <a href="project-lya-stacks.html">Tripodi et al.</a></span></li>
+        <li><time>Jan 2025</time><span>How bursts of star formation move galaxies in and out of UV-selected samples: <a href="project-uvlf-variability.html">Basu et al.</a></span></li>
+        <li><time>Aug 2024</time><span>Interpreting Lyα emission at <i>z</i> &gt; 5 with SPICE: <a href="project-lya-emission.html">Bhagwat et al.</a></span></li>
+        <li><time>Oct 2023</time><span>The SPICE simulations are presented: <a href="project-feedback-reionisation.html">Bhagwat et al.</a></span></li>
+      </ul>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="shell footer-grid">
-      <div><a class="brand" href="index.html">SPICE</a><p>Radiation-hydrodynamics simulations of stellar feedback, the first galaxies, and cosmic reionisation.</p></div>
-      <div class="footer-links"><a href="simulations.html">Project description</a><a href="publications.html">Cite SPICE</a><a href="contact.html">Contact</a><a href="https://github.com/Anikbh11/spice" target="_blank" rel="noopener">GitHub</a></div>
+    <div class="shell footer-row">
+      <p>© The SPICE Collaboration · Images and videos CC BY 4.0</p>
+      <nav class="footer-links" aria-label="Footer"><a href="research.html#cite">Cite SPICE</a><a href="people.html#contact">Contact</a></nav>
     </div>
   </footer>
 
